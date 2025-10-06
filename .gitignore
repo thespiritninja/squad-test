@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg
+*.egg-info/
+.env/
+.venv/
+venv/
+env/
+
+# Environments
+.env
+.venv
+venv
+env
+pip-wheel-metadata/
+share/python-wheels/
+*.pth
+
+# Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.bak
+*.swo
+
+# Project-specific files
+.DS_Store
+.project
+.settings/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Tests
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Miscellaneous
+tmp/
+*-env/
+*__pycache__/
+*.log
